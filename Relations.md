@@ -18,4 +18,4 @@ Note that a direct SubClassOf / is\_a should be used to connect two stages when 
 
 These are still experimental. Look at individual ontologies for details.
 
-See [Timings](Timings.md) page
+See [[Timings]] page

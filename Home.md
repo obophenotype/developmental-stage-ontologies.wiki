@@ -65,7 +65,7 @@ These ontologies are described here:
 
 ## Guidelines for contributors of stage ontologies ##
 
-See [ContributorGuidelines](ContributorGuidelines.md)
+See [[ContributorGuidelines]]
 
 ## Recording Timing Information ##
 
@@ -73,7 +73,7 @@ See [[Timings]]
 
 ## Stage Relations ##
 
-See [Relations](Relations.md)
+See [[Relations]]
 
 ## Papers and Presentations ##
 
