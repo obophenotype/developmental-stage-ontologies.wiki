@@ -67,9 +67,9 @@ These ontologies are described here:
 
 See [ContributorGuidelines](ContributorGuidelines.md)
 
-## Recordining Timing Information ##
+## Recording Timing Information ##
 
-See [Timings]
+See [[Timings]]
 
 ## Stage Relations ##
 
