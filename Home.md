@@ -69,7 +69,7 @@ See [ContributorGuidelines](ContributorGuidelines.md)
 
 ## Recordining Timing Information ##
 
-See [Timings](Timings.md)
+See [Timings]
 
 ## Stage Relations ##
 
