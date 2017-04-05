@@ -10,13 +10,17 @@ purls; for example:
   * http://purl.obolibrary.org/obo/zfs.obo
   * http://purl.obolibrary.org/obo/zfs.owl
 
+You can see the full metadata and list of files on the OBO page for that ontology:
+
+  * http://obofoundry.org/ontology/zfs.html
+
 Or via dedicated web interfaces (e.g. ZFIN) or OntoBee
 (e.g. http://purl.obolibrary.org/obo/ZFS_0000044 )
 
 Currently this repository is the source for the following stage ontologies:
 
-  * MmusDv (mouse) (purl not yet registered)
-  * HsapDv (human) (purl not yet registered)
+  * [MmusDv](http://obofoundry.org/ontology/mmusdv.html) (mouse)
+  * [HsapDv](http://obofoundry.org/ontology/hsapdv.html) (human)
   * OlatDv (medaka) (purl not yet registered)
   * ZFS (zebrafish) - [Browse](http://purl.obolibrary.org/obo/ZFS_0100000)
 
