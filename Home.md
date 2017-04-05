@@ -1,7 +1,7 @@
 This repository is for the collection of species-specific stage
 ontologies.
 
-STATUS: Alpha - some of the links below will not work until purls are registered
+NOTE - some of the links below will not work until purls are registered
 
 This repository is primarily for the developers of these
 ontologies. End-users should access these ontologies via their standard
